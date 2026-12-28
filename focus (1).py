@@ -2,7 +2,7 @@ import ctypes, json, os, random, re, threading, time, tkinter as tk, urllib.requ
 from tkinter import messagebox
 from pathlib import Path
 
-AWAY_LIMIT, MAX_EXTRA, MAX_BREAKS = 120, 15, 3
+AWAY_LIMIT, MAX_EXTRA, MAX_BREAKS = 10, 15, 3
 MODEL = "gemini-flash-latest"
 DATA = Path.home() / "focus_data.json"
 BG, CARD, FG, ACCENT, RED, GREEN = "#0f1115", "#1b1f27", "#f2f2f2", "#4cc2ff", "#ff5c5c", "#4ade80"
