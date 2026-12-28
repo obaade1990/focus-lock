@@ -1,0 +1,13 @@
+name: Build Focus Lock
+on: [push, workflow_dispatch]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install pyinstaller
+      - run: pyinstaller --onefile --noconsole --name FocusLock focus.py
+      - uses: actions/upload-artifact@v4
+        with: { name: FocusLock, path: dist/FocusLock.exe }
